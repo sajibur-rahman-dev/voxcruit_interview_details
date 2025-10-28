@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Voxcruit - Interview Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .ai-recommendation {
+            background: #fdeaea;
+            border-left: 5px solid #dc3545;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .score-box {
+            background: #fff;
+            border-radius: 10px;
+            padding: 10px 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .skill-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 15px;
+        }
+
+        .candidate-info {
+            background: #fff;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid p-4 bg-light">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <div>
+                <a href="#" class="btn btn-outline-secondary btn-sm">&larr; Back</a>
+                <span class="ms-2 text-muted">Dashboard > Candidates > <strong>MD Liton Hossain</strong></span>
+            </div>
+            <div>
+                <button id="openAll" class="btn btn-primary btn-sm">
+                    Open All Q&A
+                </button>
+                <button id="closeAll" class="btn btn-outline-secondary btn-sm">
+                    Close All Q&A
+                </button>
+            </div>
+        </div>
+
+        <div class="row g-3">
+            <!-- Left Main Section -->
+            <div class="col-lg-8">
+                <div>
+                    <h4>MD Liton Hossain</h4>
+                    <p class="text-muted mb-2">
+                        Review candidate identity, scores, responses, and AI
+                        recommendation.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="ai-recommendation mb-3">
+                        <strong>AI Recommendation</strong>
+                        <p class="mb-0 mt-2">
+                            The candidate demonstrated a lack of depth in understanding test
+                            frameworks in the first response. While the second response
+                            showcased problem-solving skills and communication abilities,
+                            the inconsistency in knowledge across questions raises concerns
+                            about the candidate’s fit for the role.
+                        </p>
+                    </div>
+
+                    <div class="score-box mb-3">
+                        <strong>Overall Score:</strong>
+                        <span class="badge bg-success">9.0</span>
+                    </div>
+                </div>
+
+                <div class="p-2 rounded bg-white">
+                    <div class="d-flex justify-content-between">
+                        <div class="d-flex justify-content-start align-items-center">
+                            <span class="badge bg-primary">Greeting</span>
+                            <span class="badge bg-success ms-2">Score: 9.0</span>
+                        </div>
+
+                        <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample"
+                            aria-expanded="false" aria-controls="collapseExample">
+                            <i class="bi bi-caret-down"></i>
+                            <!-- collpase -->
+                        </button>
+                    </div>
+                    <div>
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus at
+                        nihil, veniam nesciunt sit soluta aliquam beatae ipsam molestiae
+                        eius ipsa quasi, saepe tempora nostrum commodi dolor consequuntur
+                        corrupti dolores?
+                    </div>
+                    <div class="collapse" id="collapseExample">
+                        <hr />
+                        <div>
+                            Some placeholder content for the collapse component. This panel
+                            is hidden by default but revealed when the user activates the
+                            relevant trigger.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="skill-card">
+                    <h6 class="fw-bold mb-2">Candidate Info</h6>
+                    <p class="mb-1"><strong>Email:</strong> liton.test@gmail.com</p>
+                    <p class="mb-1"><strong>Role:</strong> Manual Software Tester</p>
+                    <span class="badge bg-success">Completed</span>
+                </div>
+
+                <div class="bg-white rounded p-3 mb-2">
+                    <h6 class="fw-bold mb-3">Language and Communication Skills</h6>
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            Grammar
+                        </div>
+                        <span class="badge bg-success">2/5</span>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- <div class="skill-card">
+            <h6 class="fw-bold mb-3">Cognitive & Thinking</h6>
+            <p>Critical Thinking: <span class="text-danger">2/5</span></p>
+            <p>Logical Reasoning: <span class="text-danger">2/5</span></p>
+            <p>Problem Solving: <span class="text-danger">2/5</span></p>
+            <p>Comprehension: <span class="text-danger">2/5</span></p>
+          </div>
+
+          <div class="skill-card">
+            <h6 class="fw-bold mb-3">Learning & Self-Awareness</h6>
+            <p>Critical Thinking: <span class="text-danger">2/5</span></p>
+            <p>Logical Reasoning: <span class="text-danger">2/5</span></p>
+            <p>Problem Solving: <span class="text-danger">2/5</span></p>
+            <p>Comprehension: <span class="text-danger">2/5</span></p>
+          </div> -->
+        </div>
+    </div>
+
+    <!-- Right Sidebar -->
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Toggle all accordion panels
+        document.getElementById("openAll").addEventListener("click", () => {
+            document.querySelectorAll(".accordion-collapse").forEach((el) => {
+                let bsCollapse = new bootstrap.Collapse(el, { show: true });
+                bsCollapse.show();
+            });
+        });
+
+        document.getElementById("closeAll").addEventListener("click", () => {
+            document.querySelectorAll(".accordion-collapse").forEach((el) => {
+                let bsCollapse = new bootstrap.Collapse(el, { hide: true });
+                bsCollapse.hide();
+            });
+        });
+    </script>
+</body>
+
+</html>
